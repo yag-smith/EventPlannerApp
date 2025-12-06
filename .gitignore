@@ -1,0 +1,30 @@
+# --- Android Studio & Gradle ---
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+.navigation
+
+# --- Archivos generados automáticamente (Basura) ---
+*.hprof
+*.pyc
+*.apk
+*.ap_
+
+# --- Seguridad (CRÍTICO) ---
+# Llaves de firma para subir a la PlayStore (NUNCA SUBIR ESTO)
+*.jks
+*.keystore
+*.p12
+*.pem
+

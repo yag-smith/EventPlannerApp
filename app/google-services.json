@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "647913597164",
+    "project_id": "eventplannerapp-75e4f",
+    "storage_bucket": "eventplannerapp-75e4f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:647913597164:android:98017a1c7e63ab5cb5ddc9",
+        "android_client_info": {
+          "package_name": "com.tecsup.eventplannerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuhh4o6Rmxdv7g1eDJYc6Um-fNeiKjpZQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
